@@ -3,9 +3,10 @@
 > Planning figures carried over from the sister associations' cost models as a starting point,
 > pending Belgian Shepherd–specific quotes. Treat as estimates, not commitments.
 
-> **Target: under R100,000 per ACCEPTED prospect.**
-> Benchmark to beat: SA Guide-Dogs trains a dog for **>R100,000**. Our breeding+raise
-> model should land **well under** that per *accepted* prospect.
+> **Internal discipline metric: under R100,000 per ACCEPTED prospect.**
+> Reference point (context, not a benchmark claim): SA Guide-Dogs states a trained
+> dog costs **>R100,000**. The metric is met only when accepted ≥ cohort cost ÷
+> R100,000 — e.g. at a R150,000 cohort cost, 2 accepted are needed.
 > Scope: **Belgian Shepherds only** (all four varieties). All figures below are **planning
 > estimates** pending the quotes listed in §5. Nothing here is a commitment or a validated price.
 
@@ -33,7 +34,7 @@ cost_per_accepted     = cohort_cost / prospects_accepted_into_pipeline
 |---|---|---|
 | Puppies born | 7 | Belgian Shepherd midpoint |
 | Alive to 8-week assessment | 6 | mortality/non-start |
-| Acceptance rate | 50% | pass all gates → 3 accepted |
+| Acceptance rate | 25–35% planning band (≈30% anchor) | 50% is NOT evidenced; the published police-centre figure ≈30% into advanced training is the planning anchor. The 3-accepted illustration below assumes 6 assessed × 50% and is an illustration, not a plan. At 30% a 6-dog cohort has ≈12% chance of zero accepted (≈18% at 25%). |
 | Cohort cost (below) | **R43,800** | estimate pending quotes |
 
 ### Base-case cost build (per cohort / litter)
@@ -49,12 +50,19 @@ cost_per_accepted     = cohort_cost / prospects_accepted_into_pipeline
 | 6-month assessment (6 × R800) | 4,800 | PENDING |
 | Pre-handover assessment (3 × R1,500) | 4,500 | PENDING |
 | Transport | 1,500 | PENDING |
-| Insurance (puppy cover) | 1,500 | PENDING |
+| Insurance (correct instrument broker-confirmed; retail pet cover typically excludes breeding/birthing) | 1,500 | PENDING |
 | Custodian support overhead | 3,000 | PENDING |
 | Association overhead (records/admin) | 4,000 | PENDING |
 | SPCA audit coordination | 1,000 | PENDING |
 | Breeding-stock health panel amortised (per litter) | 5,000 | PENDING |
-| **Total cohort cost** | **43,800** | |
+| **Interim priced-lines total** | **43,800** | excludes pending-quote lines below; never quoted as a cohort price |
+
+Pending-quote lines excluded from the interim total, priced at re-issue: stud stack
+(fee/progesterone/AI/travel); dam lifecycle charge (acquisition + keeping outside
+the cycle); deworming rounds, rabies, litter registration, tick prevention; exit
+holding, sterilisation and rehoming per failed dog; retired-dog provision;
+kennel/whelping capital per facility. The re-issued cohort cost will land ABOVE
+R43,800.
 
 ### Base-case unit costs
 
@@ -62,14 +70,14 @@ cost_per_accepted     = cohort_cost / prospects_accepted_into_pipeline
 |---|---:|
 | cost / puppy born | R6,257 |
 | cost / assessed (6) | R7,300 |
-| **cost / accepted (3)** | **R14,600** ✅ under R100k |
+| **cost / accepted (3)** | **R14,600** at 50% (illustration, not the plan); ≈R24,333 @30% / R29,200 @25% |
 
 ---
 
 ## 3. Sensitivity table
 
 We vary **accepted count** and **cohort cost** (both driven by litter size, survival,
-acceptance rate, and price variance). Worst realistic cell still beats target.
+acceptance rate, and price variance). Cells show priced lines only; pending-quote lines land at re-issue.
 
 | Cohort cost ↓ / Accepted → | 1 accepted | 2 accepted | 3 accepted | 4 accepted |
 |---|---:|---:|---:|---:|
@@ -77,11 +85,17 @@ acceptance rate, and price variance). Worst realistic cell still beats target.
 | R43,800 (base) | R43,800 | R21,900 | **R14,600** | R10,950 |
 | R60,000 (price +30% / more overhead) | R60,000 | R30,000 | R20,000 | R15,000 |
 | R80,000 (pessimistic) | R80,000 | R40,000 | R26,667 | R20,000 |
+| R120,000 (re-issued incl. pending lines) | R120,000 | R60,000 | R40,000 | R30,000 |
 
-**Reading:** even the single-accepted / pessimistic cell (R80,000) is **under R100k**. The
-model beats the Guide-Dogs benchmark with wide margin in the base and lean cases. The risk
-to watch is **low acceptance rate on a small litter** — mitigate via sire/dam selection
-(§4) and honest early failure (dogs exit to rehoming, not forced into the pipeline).
+**Reading:** the table covers PRICED LINES ONLY. Pending-quote lines (stud stack, dam
+lifecycle, litter registration, exit holding/sterilisation/rehoming, retired-dog
+provision, kennel/whelping capex) enter at re-issue, so the re-issued cohort cost will
+land above R43,800. At a re-issued R120,000 cohort cost with 1 accepted, cost/accepted =
+R120,000 — the metric can breach when acceptance is low, which is exactly why acceptance
+is planned at 25–35% and why zero-accepted cohorts are budgeted, not treated as
+impossible. The risk to watch is **low acceptance on a small litter** — mitigate via
+sire/dam selection (§4) and honest early failure (dogs exit to rehoming, not forced into
+the pipeline).
 
 ---
 
@@ -108,9 +122,9 @@ to watch is **low acceptance rate on a small litter** — mitigate via sire/dam 
 | Q3 | Feed (dam + 10 wks puppies) | Feed sponsor or retailer | Cash / in-kind |
 | Q4 | Microchips (ISO) | **Chip manufacturer (in-kind target)** | In-kind |
 | Q5 | Temperament/behaviour assessments (8wk, 6mo, pre-handover) | Certified assessor | Cash |
-| Q6 | Insurance (puppy cover) | Pet insurer | Cash |
+| Q6 | Insurance — correct commercial instrument (retail pet cover typically excludes breeding/birthing) | Broker | Cash |
 | Q7 | Transport (vet/assessment/handover) | Logistics sponsor or own fleet | Cash / in-kind |
-| Q8 | SPCA audit coordination | SPCA (welfare auditor) | Non-cash / access |
+| Q8 | Inspection/audit coordination — inspection invited, endorsement never claimed | NSPCA/local SPCA process + independent welfare auditor | Non-cash / access |
 
 Once ≥6 of 8 quotes are in, replace the §2 estimates with validated figures and re-run §3.
 

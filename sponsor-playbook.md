@@ -49,14 +49,14 @@ A short table: action, owner, due date. Logged in `sponsor-outreach-log.csv`.
 
 | Segment | Why it fits | Likely ask |
 |---|---|---|
-| **Gambling / gaming CSI** | Large mandated CSI budgets; community/safety fit | Litter sponsorship (≈R43,800/cohort) or multi-litter |
+| **Gambling / gaming CSI** | Large mandated CSI budgets; community/safety fit | Litter sponsorship at actual re-issued cost, or multi-litter |
 | **Mining (West Rand/Gauteng platinum & gold)** | Local employer CSI; security/safety adjacency | Cohort or facility support |
 | **Logistics / transport** | Fleet & transport CSI; can give in-kind moves | In-kind transport (Q7) |
 | **Security estates / HOAs** | Community safety mandate; West Rand presence | Litter or custodian support |
 | **Microchip manufacturer** | Direct in-kind fit (Q4) | In-kind ISO chips |
 | **Feed sponsor** | Recurring in-kind (Q3) | In-kind feed |
 | **Vet group** | In-kind/discounted panels (Q1/Q2) | Discounted or in-kind vet |
-| **Gift of the Givers (partners@)** | Disaster/community relief; sustainable-pilot fit | Sustainable pilot + quarterly reporting |
+| **Gift of the Givers (info@)** | Disaster/community relief; sustainable-pilot fit | Sustainable pilot + quarterly reporting |
 
 ---
 
@@ -66,13 +66,16 @@ Every ask below is framed as support for a **pilot supply route** — not an off
 
 1. **In-kind first** (chips, feed, vet, transport) — reduces `cost_per_accepted` directly.
 2. **Litter sponsorship** — name a cohort (no puppy "ownership"; recognition only, per
-   welfare rules). ≈R43,800/base cohort (see `cost-model.md`).
+   welfare rules). Price quoted only at actual re-issued cost once ≥6/8 quotes
+   validate — the interim ≈R43,800 is a priced-lines-only planning estimate, never
+   a cohort price (see `cost-model.md`).
 3. **Multi-cohort / programme** — sustained supply, quarterly reporting.
 4. **Custodian support** — feed/vet/top-up for approved homes.
 
 ---
 
-## 4. Gift of the Givers — `partners@` pitch outline
+## 4. Gift of the Givers — `info@` pitch outline (public contacts: info@;
+donations@ for tax queries)
 
 > Send as a short, plain email. No hype. Attach the standards + cost model.
 
