@@ -9,7 +9,7 @@
   <script>
     (function () {
       var t = 'light';
-      try { t = localStorage.getItem('acebear-theme') || 'light'; } catch (e) {}
+      try { t = localStorage.getItem('wrbsa-theme') || 'light'; } catch (e) {}
       if (t !== 'dark') t = 'light';
       document.documentElement.setAttribute('data-theme', t);
     })();
@@ -1046,6 +1046,15 @@ p { text-wrap: pretty; }
   .breed__glance dl > div { flex-direction: column; align-items: flex-start; gap: 2px; }
   .breed__glance dd { text-align: left; }
 }
+
+/* Mobile breed readability (round 2) */
+@media (max-width: 640px) {
+  #breed { padding-block: 56px; }
+  .breed__copy > p { line-height: 1.75; margin-bottom: 20px; }
+  .breed__glance dt { font-size: 12.5px; }
+  .breed__glance dd { font-size: 16px; line-height: 1.45; }
+  .breed__glance-foot { font-size: 13.5px; line-height: 1.6; }
+}
 </style>
 </head>
 <body>
@@ -1529,7 +1538,7 @@ p { text-wrap: pretty; }
       btn.addEventListener('click', function () {
         var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         root.setAttribute('data-theme', next);
-        try { localStorage.setItem('acebear-theme', next); } catch (e) {}
+        try { localStorage.setItem('wrbsa-theme', next); } catch (e) {}
         sync();
       });
       requestAnimationFrame(function () {
